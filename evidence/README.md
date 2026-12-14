@@ -1,5 +1,7 @@
 # 来源与复核
 
+App 动手四课使用独立的 [2026-12-14 来源索引](app-december-source-map.md)、[文件清单](app-december-sources.json)和[复核记录](app-december-validation.md)。[课堂练习](../labs/app-december/README.md)和历史产品验证分开记录。
+
 App 进阶六期使用独立的 [2026-10-26 来源索引](app-october-source-map.md)、[来源清单](app-october-sources.json)和[复核记录](app-october-validation.md)。这是后续项目更新的学习快照，不覆盖下面的历史采集记录，也不扩张个人贡献范围。
 
 手机端课程单独进入 [App 来源索引](app-source-map.md)、[App 清单](app-sources.json)、[负责范围与 Git 证据](app-contributions.md)和 [App 复核记录](app-validation.md)。它与下述 Frame 快照分开维护，使用自己的 App 源码根目录。

@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "primary_repository": "app",
+  "captured_date": "2026-12-14",
+  "basis": "Local working files. SHA-256 over raw file bytes. Symbols and first-match lines for reading only. No authorship claim or live acceptance.",
+  "repositories": {
+    "app": {
+      "head": "f060a529fee34c5fd024cc035d7edc7a36ad755b",
+      "working_tree_dirty": true
+    },
+    "workspace": {
+      "head": "07451775f4ce08db3dad22119ca2bc1d4129b82b",
+      "working_tree_dirty": true
+    }
+  },
+  "sources": [
+    {
+      "id": "source-81a0c3d16d",
+      "path": "lib/app/pages/events/README.md",
+      "sha256": "ced9c35d002ae4a6e6e293bb73a27c61a49514cb2681030a72dcfc142afb6129",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "必填提示"
+      ],
+      "symbol_first_match_lines": {
+        "必填提示": 38
+      },
+      "modified_from_head": true
+    },
+    {
+      "id": "source-4085a3f002",
+      "path": "lib/app/pages/events/christmas_gift_activity.dart",
+      "sha256": "3630fd12526b643a3801844346af2dc805c85be23ee63d6430b317c21fc9ec09",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "_wrap()",
+        "ListenableBuilder("
+      ],
+      "symbol_first_match_lines": {
+        "_wrap()": 288,
+        "ListenableBuilder(": 620
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-1cd7880f11",
+      "path": "lib/app/pawventures/christmas_gift.dart",
+      "sha256": "e2e79e3ab9a8003ad6806c8945512d18d37eb367536f317d40e62f2238f1928f",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "class ChristmasGiftSession",
+        "void updateName",
+        "void _clearIssue",
+        "Future<bool> confirm("
+      ],
+      "symbol_first_match_lines": {
+        "class ChristmasGiftSession": 160,
+        "void updateName": 255,
+        "void _clearIssue": 267,
+        "Future<bool> confirm(": 387
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-4e6d2bc36f",
+      "path": "lib/app/pages/events/christmas_gift_sheet.dart",
+      "sha256": "a687999ea9c47c8d4e949740c0cee8edf1d34da334f3008a9e0ed20d4bf7eafa",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "class _GiftForm",
+        "class _GiftField",
+        "inlineError"
+      ],
+      "symbol_first_match_lines": {
+        "class _GiftForm": 869,
+        "class _GiftField": 1056,
+        "inlineError": 1075
+      },
+      "modified_from_head": true
+    },
+    {
+      "id": "source-7ff4226bb7",
+      "path": "test/app/pawventures/christmas_gift_session_test.dart",
+      "sha256": "f149d40e864eef6ff9c958eeb0eb2cefa54bb6c7e865dc18bd557d6c645b3f40",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "blank gift fields do not upload"
+      ],
+      "symbol_first_match_lines": {
+        "blank gift fields do not upload": 84
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-f3898709d7",
+      "path": "test/app/pages/events/christmas_gift_flow_test.dart",
+      "sha256": "8608ff9f22ef182309af428529e308d1866f716eb1d88b76356260e73d252f67",
+      "used_by": [
+        "besideyou-app/14-gift-validation.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "Wrap shows missing prompts inside the inputs"
+      ],
+      "symbol_first_match_lines": {
+        "Wrap shows missing prompts inside the inputs": 202
+      },
+      "modified_from_head": true
+    },
+    {
+      "id": "source-dcd00e3329",
+      "path": "lib/app/pages/pet_create/README.html",
+      "sha256": "0888293c02a91e7d0ec3075bf71263d764905024299897be4d63df644d07de3b",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "同一建宠草稿的照片重试"
+      ],
+      "symbol_first_match_lines": {
+        "同一建宠草稿的照片重试": 162
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-db5d97b2cc",
+      "path": "lib/app/pages/pet_create/memory/pet_create_memory_page.dart",
+      "sha256": "228435e850a44edd2ec20d79e365fc30377604c86f8feeaefc25496461bfec2a",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "_submitMemory()"
+      ],
+      "symbol_first_match_lines": {
+        "_submitMemory()": 123
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-9cf1baf4bc",
+      "path": "lib/app/pages/pet_create/flow/pet_create_flow_step_pages.dart",
+      "sha256": "01e4a9ab6b5501860837e7d32f138aa5d39314a8d1ebe5c80282d926509813fc",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "finalSubmission",
+        "submitPetAndContinue"
+      ],
+      "symbol_first_match_lines": {
+        "finalSubmission": 235,
+        "submitPetAndContinue": 246
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-8324664057",
+      "path": "lib/app/pages/pet_create/flow/pet_create_flow_coordinator.dart",
+      "sha256": "50bbea5b31aef67fd779857b0245f6aef971fb2d3bd7aefbdf63f7c0895be7ef",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "Future<void> submitPetAndContinue",
+        "submissionIsCurrent()",
+        "_openCreatedAddSpacePetSpace",
+        "Future<void> _showSubmitFailure"
+      ],
+      "symbol_first_match_lines": {
+        "Future<void> submitPetAndContinue": 182,
+        "submissionIsCurrent()": 238,
+        "_openCreatedAddSpacePetSpace": 395,
+        "Future<void> _showSubmitFailure": 862
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-3f24cd106c",
+      "path": "lib/app/pages/pet_create/flow/pet_create_flow_submitter.dart",
+      "sha256": "d566555d8e18012d1fc299a3971ad06069df6482001e00910382362a2edb0c6d",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "_prepareCreateRequest",
+        "rememberUploadedPhoto",
+        "_submitDraftToServer",
+        "clearUploadedPhotos"
+      ],
+      "symbol_first_match_lines": {
+        "_prepareCreateRequest": 97,
+        "rememberUploadedPhoto": 162,
+        "_submitDraftToServer": 58,
+        "clearUploadedPhotos": 240
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-f7f185f7a3",
+      "path": "lib/app/pages/pet_create/flow/pet_create_flow_controller.dart",
+      "sha256": "76ebd5c4ddc93ac2c51ba67205a5b5a20d32cc7f01586e9915a78d4f0245555b",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "uploadedPhotoAt",
+        "void updateFacePhotoSelection",
+        "void updateFullBodyPhotoSlots",
+        "void updateCreateContext"
+      ],
+      "symbol_first_match_lines": {
+        "uploadedPhotoAt": 100,
+        "void updateFacePhotoSelection": 236,
+        "void updateFullBodyPhotoSlots": 257,
+        "void updateCreateContext": 285
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-df3471986b",
+      "path": "lib/app/pages/pet_create/data/pet_create_repository.dart",
+      "sha256": "12ab17016044ce50d94ed72b9476353bd0b72809f14658a1e22c9d0758b26b78",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "class GatewayPetCreateRepository",
+        "uploadSourceImage",
+        "createPet("
+      ],
+      "symbol_first_match_lines": {
+        "class GatewayPetCreateRepository": 32,
+        "uploadSourceImage": 23,
+        "createPet(": 29
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-cadf319477",
+      "path": "test/app/pages/pet_create/flow/pet_create_flow_submitter_test.dart",
+      "sha256": "6fe2bc0099e911a22f1a3bc4e9f08d9877337ff5c6415b4ec423fef9fd7505b3",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "only retries the failed photo",
+        "add-space keeps uploads",
+        "refreshing the same draft context"
+      ],
+      "symbol_first_match_lines": {
+        "only retries the failed photo": 205,
+        "add-space keeps uploads": 235,
+        "refreshing the same draft context": 293
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-e9e8077fec",
+      "path": "test/app/di/besideyou_app_scope_lifecycle_test.dart",
+      "sha256": "acbe213f2efd23e7e98f9dbe2d81335aded7e47631cbfe4e24c8a65428cc24b1",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "rememberUploadedPhoto",
+        "uploadedPhotoAt"
+      ],
+      "symbol_first_match_lines": {
+        "rememberUploadedPhoto": 1094,
+        "uploadedPhotoAt": 1127
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-b18b1984e6",
+      "path": "test/app/pet_create_share_photo_to_pet_space_flow_test.dart",
+      "sha256": "5ebb1f952dcdce88d33dd9f757012362d2495a7e62e434756cc03deb2db777c0",
+      "used_by": [
+        "besideyou-app/15-photo-retry.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "add-space memory submission enters created pet space"
+      ],
+      "symbol_first_match_lines": {
+        "add-space memory submission enters created pet space": 426
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-33a8785f7d",
+      "path": "lib/app/pages/manage_companions/README.html",
+      "sha256": "7454bcd7c71cff57ab608e3a5ca76579aa22f8c873b43078eb24edb1c9211c5c",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "槽位展示",
+        "槽位动作"
+      ],
+      "symbol_first_match_lines": {
+        "槽位展示": 19,
+        "槽位动作": 20
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-00dbde0494",
+      "path": "lib/app/pets/README.md",
+      "sha256": "bbf601615774af3aa591837ca5051368b49be3878a7c2a2c07b1e528d63117e6",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "V2 解锁成功的回执"
+      ],
+      "symbol_first_match_lines": {
+        "V2 解锁成功的回执": 42
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-340d49e694",
+      "path": "lib/app/pages/manage_companions/manage_companions_page.dart",
+      "sha256": "2db8c37f6c13911e2d1a7d6fa8398b9140659d48395ef052bb5fa9e89a112890",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "showAvailableSlots",
+        "Future<void> _handleAddSpace",
+        "showQuoteAgain",
+        "Future<bool> _unlockSlot",
+        "appliedReceipt"
+      ],
+      "symbol_first_match_lines": {
+        "showAvailableSlots": 230,
+        "Future<void> _handleAddSpace": 1193,
+        "showQuoteAgain": 1324,
+        "Future<bool> _unlockSlot": 1483,
+        "appliedReceipt": 1589
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-2c7b79d96c",
+      "path": "lib/app/pets/pet_slots_repository.dart",
+      "sha256": "74d07fb7eeb58e1359eae94466bd34f8f896dd5b140d13bafaa12f32a44ae22e",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "bool get hasSlotActions",
+        "transaction <= 0"
+      ],
+      "symbol_first_match_lines": {
+        "bool get hasSlotActions": 79,
+        "transaction <= 0": 185
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-068dbf5b1c",
+      "path": "lib/app/pages/my_space/my_space_page_logic.dart",
+      "sha256": "ca1fff27c37dfeec2f7c0bd3a273b286a023a5c20b751b41eec7486e7af4d64b",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "availableSlotCount",
+        "applySlotUnlockReceipt"
+      ],
+      "symbol_first_match_lines": {
+        "availableSlotCount": 59,
+        "applySlotUnlockReceipt": 172
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-19c7a4c070",
+      "path": "lib/app/pets/user_pet_center_load_controller.dart",
+      "sha256": "5b41aea2dbf4c18aa6f9218e8320dbcfd0edded9b60441e5a50b3e8bb2dae802",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "bool applySlotUnlockReceipt",
+        "final int generation = ++_generation",
+        "if (generation == _generation)"
+      ],
+      "symbol_first_match_lines": {
+        "bool applySlotUnlockReceipt": 77,
+        "final int generation = ++_generation": 233,
+        "if (generation == _generation)": 245
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-0c552a64c7",
+      "path": "test/app/pages/manage_companions_add_slots_test.dart",
+      "sha256": "17c23ae457c5a3b4179e8ecf44f8cf003104acc7503f0d24a846e1c3066bef16",
+      "used_by": [
+        "besideyou-app/16-slot-receipt.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "V2 white Add can pre-buy",
+        "V2 grey asks to use",
+        "V2 total of eight"
+      ],
+      "symbol_first_match_lines": {
+        "V2 white Add can pre-buy": 275,
+        "V2 grey asks to use": 390,
+        "V2 total of eight": 433
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-e0942d6959",
+      "path": "lib/app/pages/moment/README.md",
+      "sha256": "3ce85347f4c241d7e6aec32ebf436580263ab2a72b826f8958718e59b5a2e265",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "视频票据仅留在",
+        "按选择顺序把相邻的视频"
+      ],
+      "symbol_first_match_lines": {
+        "视频票据仅留在": 110,
+        "按选择顺序把相邻的视频": 131
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-3a6fad52e7",
+      "path": "lib/app/media/README.md",
+      "sha256": "8c28ac20390cad291047995f528d3b182bd832763e05391809df02b03a513b25",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "视频文件预检"
+      ],
+      "symbol_first_match_lines": {
+        "视频文件预检": 86
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-954dfd4ea7",
+      "path": "lib/app/api/README.md",
+      "sha256": "477df0a47a40b4b4fc37bd9cc692dea449c99b6019582522685fd20ff5fcd7d2",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "每次尝试只发一个固定长度的 PUT"
+      ],
+      "symbol_first_match_lines": {
+        "每次尝试只发一个固定长度的 PUT": 577
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-1fe5fc4693",
+      "path": "lib/app/pages/moment/moment_edit_page.dart",
+      "sha256": "e96e7a186cd3993a475d6115deb3f0624242f5511894567f7b851ca763f72d23",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "_handleUpload()",
+        "_uploadOnce()"
+      ],
+      "symbol_first_match_lines": {
+        "_handleUpload()": 486,
+        "_uploadOnce()": 497
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-fe3af3a159",
+      "path": "lib/app/pages/moment/moment_media_file_resolver.dart",
+      "sha256": "e5a07ce250d2bdd65f84a5ffcc028ecd45d40552046706d6464475882d67d2fe",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "class SystemMomentMediaFileResolver",
+        "Stream<AppMediaResolveResult> _resolveInOrder"
+      ],
+      "symbol_first_match_lines": {
+        "class SystemMomentMediaFileResolver": 39,
+        "Stream<AppMediaResolveResult> _resolveInOrder": 88
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-706b12372a",
+      "path": "lib/app/pages/moment/data/moment_repository.dart",
+      "sha256": "5fde06d4f06ca3ace47e595858a52a87bea3bae3ec27c81c4e60316916cbc139",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "_saveMedia<T>",
+        "class MomentUploadFile"
+      ],
+      "symbol_first_match_lines": {
+        "_saveMedia<T>": 126,
+        "class MomentUploadFile": 509
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-de07223f3e",
+      "path": "lib/app/media/app_video_upload_snapshot.dart",
+      "sha256": "750f3044d33e81ef80a7cba70382afbae3bc1396b31b552821033a6a529c962f",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "class AppVideoUploadFile",
+        "preflight(",
+        "yield block"
+      ],
+      "symbol_first_match_lines": {
+        "class AppVideoUploadFile": 73,
+        "preflight(": 97,
+        "yield block": 189
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-7563245136",
+      "path": "lib/app/api/app_api_video_upload.dart",
+      "sha256": "329e8e806ce53c08a34065c4ebee524bab71990f766c0b9502671007fda6d432",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "Future<String> _upload",
+        "snapshot.openStream"
+      ],
+      "symbol_first_match_lines": {
+        "Future<String> _upload": 72,
+        "snapshot.openStream": 124
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-fade89b24a",
+      "path": "lib/app/api/app_api_direct_upload.dart",
+      "sha256": "1b4c97e0be3a0a439cc2f14f8c6307ad57e051d20dd643221beb683b24afbd82",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "Future<void> putStream"
+      ],
+      "symbol_first_match_lines": {
+        "Future<void> putStream": 94
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-985983f7b4",
+      "path": "test/app/api/app_api_video_upload_test.dart",
+      "sha256": "8dbd7af777fede35038fe033bac2c0ffe5308bef25c4f315e6b5deb70ff2eb00",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "a changed second block fails",
+        "a picked video reopens a verified stream",
+        "transient PUT failure retries"
+      ],
+      "symbol_first_match_lines": {
+        "a changed second block fails": 59,
+        "a picked video reopens a verified stream": 238,
+        "transient PUT failure retries": 375
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-9d7869b868",
+      "path": "test/app/pages/moment_media_file_resolver_test.dart",
+      "sha256": "41d65101d860b6021890e0f6e4878a9a195064165efe8a5fcb4d95d3b5ded289",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "preflights two adjacent videos"
+      ],
+      "symbol_first_match_lines": {
+        "preflights two adjacent videos": 17
+      },
+      "modified_from_head": false
+    },
+    {
+      "id": "source-2e64849edc",
+      "path": "goals/2026-12-12-besideo-ux-performance/assessment.md",
+      "sha256": "75940effb8958cec8a346ea0294ad82f96bb846a4a901662f7b7157a61a4937e",
+      "used_by": [
+        "besideyou-app/17-video-stream.md"
+      ],
+      "source_fragments": [],
+      "symbols": [
+        "video-file-stream",
+        "android-upload-benchmark",
+        "id=\"dual-video-preflight\""
+      ],
+      "symbol_first_match_lines": {
+        "video-file-stream": 82,
+        "android-upload-benchmark": 100,
+        "id=\"dual-video-preflight\"": 123
+      },
+      "modified_from_head": false
+    }
+  ]
+}

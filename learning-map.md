@@ -2,7 +2,9 @@
 
 [返回首页](README.md)
 
-已有 Flutter 基础，想从近期 App 更新练习进阶能力，走 [六期项目课程](besideyou-app/README.md#october-series)：布局约束 → 时间与权限 → 异步隔离 → 持久恢复 → 弹窗调度 → 音频场景。配套[离线实验](labs/app-october/README.md)帮助检验自己的解释。
+如果能描述需求，却不知道第一行代码怎么写，走 [App 动手四课](besideyou-app/README.md#december)。先试 [礼物必填](besideyou-app/14-gift-validation.md)，只改一个函数。能用第二组输入解释结果后，再学照片补传、异步回包和视频分块。最后用[面试复述卡](interview/app-practice.md)整理真正由自己完成的部分。
+
+已有 Flutter 基础，想从十月的 App 更新练习进阶能力，走 [六期项目课程](besideyou-app/README.md#october-series)：布局约束 → 时间与权限 → 异步隔离 → 持久恢复 → 弹窗调度 → 音频场景。配套[离线实验](labs/app-october/README.md)帮助检验自己的解释。
 
 要理解自己负责的手机 App 开发，走 [BesideYou App 学习顺序](besideyou-app/README.md)。其中有独立的提交范围、数据流、基础与业务章节；下方既有课程和问题地图继续围绕 Frame。
 
