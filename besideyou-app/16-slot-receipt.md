@@ -61,7 +61,7 @@ Future<void> read(Future<int> reply) async {
 2. `await` 让这个方法在这里等。界面仍能处理别的事件，比如成交回执先把 `generation` 加一，再把 `visible` 设成 2。
 3. 等到 A 带着 1 回来，`count` 确实拿到了 1。`started == generation` 此时是 `1 == 2`，写入条件不成立。请求能结束，界面仍保留新值。
 
-如果 `await` 很陌生，先读[一次等待的顺序](../beginner/03-future-await.md)。离线实验用 `Completer` 人为决定旧结果在哪一刻回来，每次运行都能重现同一个顺序。
+如果 `await` 很陌生，先读[一次等待的顺序](../beginner/03-future-await.md)。想弄清楚 `++generation` 先加一还是先取值、`old.complete(1)` 怎样让暂停的代码继续，跟着 [03A 的两列执行顺序](../beginner/03a-controlled-future.md)走一遍。
 
 ## 自己改一个条件
 

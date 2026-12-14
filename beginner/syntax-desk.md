@@ -6,6 +6,20 @@
 
 | 写法 | 先怎样读 | 注意 / 去哪补 |
 | --- | --- | --- |
+| `void main() { ... }` | 程序从 main 进入，大括号包住函数体 | [00 跑起来](00-first-run.md) |
+| `print('[$name]')` | 把变量值放进方括号之间输出 | [00 看清空格](00-first-run.md) |
+| `name.trim().isEmpty` | 取去掉两端空白的结果，再读是否为空 | [01A 条件](01a-conditions.md) |
+| `<String>{}` / `<String>[]` | 空的字符串集合 / 空的字符串列表 | [01A Set](01a-conditions.md) |
+| `<int, String>{}` | 用整数键查文字的空 Map | [04A 按键查回执](04a-collections-loops.md) |
+| `!done` / `value!` | 布尔值取反 / 断言这个值非空 | [04A 位置不同，读法不同](04a-collections-loops.md) |
+| `for (var i = 0; i < n; i++)` | 从 0 开始，每轮加一，到 n 就停 | [04A 逐轮手算](04a-collections-loops.md) |
+| `for (final (i, x) in list.indexed)` | 每轮取出下标 i 和对应的元素 x | [04A 两种编号](04a-collections-loops.md) |
+| `++i` / `i++` | 都加一，表达式分别取新值和旧值 | [03A 版本号](03a-controlled-future.md) |
+| `old.future` / `old.complete(1)` | 让别人能等结果 / 提供一次结果 | [03A 谁在等待](03a-controlled-future.md) |
+| `ok ? a : b` | ok 为真选 a，否则选 b | [04B 算剩余量](04b-streams.md) |
+| `async*` / `yield n` | 定义异步生成器 / 交出一个值 | [04B 一次给一个](04b-streams.md) |
+| `await for` | 等待流里的值，每来一个处理一次 | [04B 接收方](04b-streams.md) |
+| `notifyListeners()` | 通知已登记的监听者，界面再读状态 | [05A 看懂一次通知](05a-notify.md) |
 | `String name = 'A';` | name是保存字符串的变量，先放A | [01 值与函数](01-values-functions.md) |
 | `name = 'B';` | 把B赋给name | 单个等号是赋值 |
 | `a == b` / `a != b` | 相等吗 / 不相等吗 | 结果是bool，不会把b赋给a |
@@ -32,7 +46,7 @@
 | `first.photoId` | 读取first这个对象保存的字段 | 同一个类的不同对象可以保存不同值 |
 | `extends StatefulWidget` | 继承StatefulWidget提供的成员与约定 | [05 Widget与State](05-widget-state.md) |
 | `if (...) return;` | 条件成立就结束当前函数 | 外层调用者不一定跟着结束 |
-| `a || b` / `a && b` | 至少一个成立 / 两个都成立 | 条件按短路规则求值 |
+| `a \|\| b` / `a && b` | 至少一个成立 / 两个都成立 | [01A 短路求值](01a-conditions.md) |
 | `!mounted` | 这份State已不再挂载 | [08 异步界面](08-async-ui.md) |
 | `widget.petId` | 这份State当前配置里的petId | [07 配置变化](07-config-updates.md) |
 | `oldWidget.petId` | 上一次配置里的petId | 不是另一份旧State |

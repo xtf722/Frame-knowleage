@@ -1,8 +1,26 @@
-# 从小例子读懂 Frame：自学课程
+# 从小例子读懂 Dart、Flutter 和项目代码
 
 [知识库首页](../README.md) · [练习运行方法](../labs/beginner/README.md) · [随手查语法](syntax-desk.md)
 
 如果你认识一些类名，但 `async`、回调、`State<T>` 这些写法本身也不熟，从这里开始。每课直接给出解释、练习和折叠答案，可以自己往下学，不需要每答一道题都等 AI 回复。
+
+<a id="start-here"></a>
+## 看得懂需求，暂时写不出代码，从这里开始
+
+**第一次只做 [00 运行第一个程序](00-first-run.md)。** 你只需要改一个空格，猜一次输出。先打开终端跑通，再试着不看答案解释结果。下一次再读 [01 值与函数](01-values-functions.md) 和 [01A 条件判断](01a-conditions.md)，就可以试试[礼物表单的第一题](../besideyou-app/14-gift-validation.md)。
+
+下面的 A、B 是插在原课之间的补充课。选择自己最先卡住的那一行，不必从头读完所有内容。
+
+| 现在卡在哪里 | 先看哪个小例子 | 读完去哪里动手 |
+| --- | --- | --- |
+| 命令写在哪？保存了怎么重跑？英文错误先看哪一行？ | [00 改一个输入，看三行输出](00-first-run.md) | [八行 Dart 程序](../labs/beginner/first_run.dart) |
+| “两个框都必填”要怎么翻译成代码？ | [01A 真假、两个 if 和 Set](01a-conditions.md) | [14 表单校验](../besideyou-app/14-gift-validation.md) |
+| 照片按什么顺序查，为什么从 0 开始？ | [04 类型](04-types-nullability.md) → [04A 挨个查位置](04a-collections-loops.md) | [15 照片补传](../besideyou-app/15-photo-retry.md) |
+| 明明写了 return，谁还会去改画面？ | [02 回调](02-callbacks.md) → [05 类与 State](05-widget-state.md) → [05A 错误提示从哪里来](05a-notify.md) | [14 回项目看表单](../besideyou-app/14-gift-validation.md) |
+| 请求被 await 挡住时，为什么别的代码还能运行？ | [03 等待](03-future-await.md) → [03A 控制回包顺序](03a-controlled-future.md) | [16 旧查询](../besideyou-app/16-slot-receipt.md) |
+| 才学会一次 return，怎么又出现了 yield？ | [04A 循环](04a-collections-loops.md) → [04B 每次交一小份](04b-streams.md) | [17 视频分块](../besideyou-app/17-video-stream.md) |
+
+**动手的小习惯**　对每个程序先写“我猜会输出____”。再运行，找到第一处不同，只改一行，重新预测。完整程序一次运行一份，标为“片段”的几行要放回对应函数。[查看实际运行记录](../evidence/beginner-december-validation.md)
 
 ## 每课怎么读
 

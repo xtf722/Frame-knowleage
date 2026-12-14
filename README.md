@@ -6,7 +6,9 @@
 
 ## 从这里开始
 
-**想从提需求走到自己写出一小段代码，先做 [第 14 课，礼物表单必填](besideyou-app/14-gift-validation.md)。** 先弄懂为什么空格也能通过简单的判空检查，亲手改两行 Dart，再去读项目里的按钮和测试。后面依次练照片补传、旧请求和视频分块。
+**刚开始自己写代码，先做 [第 00 课，运行八行 Dart](beginner/00-first-run.md)。** 改一个空格，看看哪一行输出会变。遇到看不懂的符号，可以从[基础课入口](beginner/README.md#start-here)按问题选课。
+
+已经会运行小程序，就试试 [第 14 课，礼物表单必填](besideyou-app/14-gift-validation.md)。亲手改两行判断，再去读项目里的按钮和测试。后面依次练照片补传、旧请求和视频分块。
 
 [四课学习路线](besideyou-app/README.md#december) · [运行离线练习](labs/app-december/README.md) · [把做过的事讲清楚](interview/app-practice.md)
 

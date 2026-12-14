@@ -23,6 +23,8 @@
 
 `List` 适合按顺序取照片，`Map` 适合拿位置去查结果。下面的独立 Dart 程序用字母代表上传回执，真实项目里会保存对象。
 
+如果不清楚 `for` 括号里的三部分哪句先执行，先看 [04A 逐轮对照表](../beginner/04a-collections-loops.md)。
+
 先试着画三格，给位置 0 和 2 打勾。现在去 [my_answers.dart](../labs/app-december/my_answers.dart) 想一想，循环应该从哪一格开始？
 
 <details>
@@ -30,9 +32,10 @@
 
 ```dart
 void main() {
+  const total = 3;
   final confirmed = <int, String>{2: 'C', 0: 'A'};
   final pending = <int>[];
-  for (var slot = 0; slot < 3; slot++) {
+  for (var slot = 0; slot < total; slot++) {
     if (!confirmed.containsKey(slot)) pending.add(slot);
   }
   print(confirmed.length);
@@ -43,7 +46,7 @@ void main() {
 </details>
 
 - `2: 'C'` 的意思是位置 2 已有 C 的回执。`confirmed.length` 是 2，只说明有两项。
-- `slot` 依次为 0、1、2。每一轮先判断 `slot < 3`，执行完再用 `slot++` 加一。
+- `slot` 依次为 0、1、2。这里 `total` 为 3。每一轮先判断 `slot < total`，执行完再用 `slot++` 加一。
 - `containsKey(1)` 为 `false`，前面的 `!` 取反，于是把 1 放进待传列表。最终输出 `2` 和 `[1]`。
 
 **轮到你。** [my_answers.dart](../labs/app-december/my_answers.dart) 的 `pendingSlots` 从已成功的张数开始找。先预测这个写法会把哪张传两次。把它改成逐个查位置，确保能处理总数变化。

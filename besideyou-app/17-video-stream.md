@@ -14,6 +14,8 @@
 | 4 | 5 | 4 | 4 | 4–7 |
 | 8 | 1 | 4 | 1 | 8 |
 
+还没用过 `yield` 时，先读 [04B 每次交一小份](../beginner/04b-streams.md)，把“这次收到多少”和“累计收到多少”分开。
+
 下面是独立 Dart 程序。只生成块长，不访问文件或网络。
 
 先试着用自己的话说出每次选块长的规则。再去 [my_answers.dart](../labs/app-december/my_answers.dart) 找到 `yield limit`，想想这句在第三轮会给出多少。
@@ -38,7 +40,7 @@ Future<void> main() async {
 
 </details>
 
-- `Future<int>` 最终给一个整数。这里的 `Stream<int>` 可以陆续给出多个整数。
+- `Future<int>` 成功时给一个整数，也可能以错误结束。这里的 `Stream<int>` 可以陆续给出多个整数。
 - `async*` 声明一个异步生成器。每次 `yield` 交出一个值，`await for` 每接到一个值就执行一次循环体。
 - `left < limit ? left : limit` 读成“剩下的够不够一块？不足就给剩余量，够就给上限”。程序依次输出 4、4、1。练习约定 `limit > 0`。
 
